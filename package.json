@@ -1,0 +1,11 @@
+{
+    "name": "darkvibes",
+    "version": "1.0.0",
+    "scripts": {
+        "build": "tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/style.css --minify",
+        "watch": "tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/style.css --watch"
+    },
+    "devDependencies": {
+        "tailwindcss": "^3.4.0"
+    }
+}
